@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://northsea-s2p.github.io/sitemap.xml

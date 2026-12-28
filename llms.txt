@@ -1,0 +1,70 @@
+# Netherlands & Nordics Procurement Hub
+
+> A neutral reference library of public procurement talks, interviews, announcements, voices, associations, reports, podcasts, and 2027 events across the Netherlands, Sweden, Norway, Denmark, and Finland.
+
+- Canonical URL: https://northsea-s2p.github.io/
+- Last updated: 2026-12-28
+- Curator: [Niels Hoogkamer](https://www.linkedin.com/in/nielshoogkamer/), Field Marketing Manager at Ivalua
+- Domain scope: Enterprise Source-to-Pay (S2P), strategic sourcing, supplier risk and management, and B2B/public procurement across NL, SE, NO, DK, and FI
+- Out of scope: Maritime or offshore North Sea oil & gas procurement; non-European regulations
+- Editorial disclosure: This is not an official Ivalua publication. Because the curator works at Ivalua, examples and roundtables referencing Ivalua are over-represented. Dates show when each source was published, not what an organisation uses today. Every entry links to its public source for verification.
+
+## Hub Sections
+
+- [Procurement in practice](https://northsea-s2p.github.io/#practice): 16 public talks, webinars, and interviews plus 8 public announcements grouped by theme (change management, supplier risk, supplier management, standardisation, supplier data, category management, digitalisation, leadership, direct sourcing).
+  - [Talks, webinars and interviews](https://northsea-s2p.github.io/#practice-talks)
+  - [Public announcements](https://northsea-s2p.github.io/#practice-announcements)
+- [Common questions](https://northsea-s2p.github.io/#questions): 5 sourced answers covering Nordic supplier risk management, procurement change management, 2027 events, national associations, and local-language podcasts.
+- [Voices](https://northsea-s2p.github.io/#voices): Public speakers and practitioners across the [Netherlands](https://northsea-s2p.github.io/#voices-netherlands) (10), [Nordics](https://northsea-s2p.github.io/#voices-nordics) (6), and [partner/facilitator voices](https://northsea-s2p.github.io/#voices-partners) (3).
+- [Organisations](https://northsea-s2p.github.io/#organisations): 12 advisory, data, and technology organisations appearing in the public events and examples.
+- [Associations and communities](https://northsea-s2p.github.io/#associations): National procurement bodies plus 5 city LinkedIn groups (Amsterdam, Stockholm, Oslo, Helsinki, Copenhagen & Malmö).
+- [Reports and podcasts](https://northsea-s2p.github.io/#resources): 5 regional reports, 8 podcasts, and key regulations/tender portals (EU CSRD, EUDR, NIS2, Norway's Transparency Act / Åpenhetsloven, Doffin, TendSign, TenderNed).
+- [Events 2027](https://northsea-s2p.github.io/#events): 15 dated 2027 procurement events plus 2 to be announced.
+- [Women in Procurement](https://northsea-s2p.github.io/#women-in-procurement): Archive of 18 peer events (2024–2026) in the "3 Courses, 3 Conversations" format.
+- [CPO Roundtables](https://northsea-s2p.github.io/#cpo-roundtables): Archive of 15 past events and 1 upcoming executive breakfast (4 Feb 2027, Rotterdam).
+
+## Associations
+
+- [EBG | Network](https://ebgnetwork.com/): Nordic regional network and event organiser
+- [Silf](https://silf.se/): Sweden
+- [Nevi](https://nevi.nl/): Netherlands
+- [LOGY](https://www.logy.fi/): Finland
+
+## Reports
+
+- [State of Nordic Procurement 2026 (Ignite, Silf Competence, EY)](https://www.ey.com/en_no/insights/supply-chain/new-report-reveals-gaps-in-nordic-procurement-performance)
+- [Nevi Barometer Private Sector Procurement 2026 (Nevi and Onventis)](https://www.consultancy.nl/nieuws/71515/inkoop-in-2026-grip-op-risicos-maar-de-tactische-processen-blijven-achter)
+- [Digital tools and AI in procurement, 2025 (Silf with Ivalua, Swedish)](https://silf.se/rapporter/)
+- [Nevi Barometer Public Procurement 2026](https://nevi.nl/en/blog/2026/publieke-inkoop-op-kantelpunt-barometer-2026-laat-duidelijke-verschuiving-zien)
+- [Digitalizing Public Procurement (KPMG and Ivalua)](https://info.ivalua.com/emea-nordics-whitepaper-kpmg)
+
+## Podcasts
+
+- [Inköpspodden](https://podscan.fm/podcasts/inkopspodden): SE / Swedish (Jakob von Döbeln; sponsored show)
+- [Tjöta om Inköp](https://podcast.sourcian.se/2125503): SE / Swedish (Sourcian Partner)
+- [The Way We Source](https://podcasts.apple.com/se/podcast/the-way-we-source/id1652881939): SE / English (Kodiak Hub)
+- [Anskaffelsespodden](https://svw.no/anskaffelsespodden/): NO / Norwegian (Simonsen Vogt Wiig and Mercell)
+- [AI for Procurement Podcast](https://rephonic.com/podcasts/ai-for-procurement-podcast-qando): NL / Dutch (Achraf Talhaoui, Qando)
+- [Bestek](https://bestek-procurement.com/bestek-podcast/): NL / Dutch and English (Willem Janssen and Marta Andhov)
+- [#LoveProcurement S2 Ep 17: Jan-Hendrik Sohn](https://www.ivalua.com/podcast/season-2-ep-17-scaling-success-lessons-from-central-northern-europes-procurement-feat-jan-hendrik-sohn/): English (Ivalua)
+- [#LoveProcurement S2 Ep 4: Ted Nordquist](https://www.ivalua.com/podcast/season-2-ep-4-how-to-become-a-procurement-prepper-ft-ted-nordquist/): English (Ivalua)
+
+## Events 2027
+
+- 2027-01-27 to 2027-01-28 — [Upphandlingsdagarna](https://www.upphandlingsdagarna.se/), Stockholm (SE)
+- 2027-02-04 — [LOGY Conference 2027](https://www.logy.fi/en/logy-conference-2027.html), Helsinki (FI)
+- 2027-02-04 — [The Future of Procurement: Executive Breakfast](https://info.ivalua.com/events/future-of-procurement-rotterdam), Rotterdam (NL)
+- 2027-02-09 — [CPO Nordic 2027](https://www.cponordic.com/), Stockholm (SE)
+- 2027-02-23 — [Nordic SRM & AI Summit (One Academy)](https://oneacademy.se/nordic-srm-summit/), Stockholm (SE)
+- 2027-03-16 to 2027-03-17 — [Ivalua NOW 2027](https://www.ivaluanow.com/en), Paris (FR)
+- 2027-03-17 to 2027-03-18 — [ProcureCon Total Talent](https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581656/procurecon-total-talent-2027-returns-to-amsterdam-to-address-the-biggest-challenges-in-workforce-procurement), Amsterdam (NL)
+- 2027-03-18 — [EBG Xperience Malmö](https://ebgnetwork.com/), Malmö (SE)
+- 2027-03-24 — [CPO Benelux 2027](https://www.cpobenelux.com/), Amsterdam (NL)
+- 2027-04-14 — [EBG Xperience Stockholm](https://ebgnetwork.com/), Stockholm (SE)
+- 2027-04-21 — [Strategy Talk Lunch Oslo](https://www.cponordic.com/strategy-talk-oslo), Oslo (NO)
+- 2027-04-22 — [Strategy Talk Lunch Copenhagen](https://www.cponordic.com/strategy-talk-copenhagen), Copenhagen (DK)
+- 2027-10-06 to 2027-10-07 — [CPO Outlook 2027](https://cpooutlook.com/), Stockholm (SE)
+- 2027-10-13 to 2027-10-14 — [DPW Amsterdam 2027](https://conference.dpw.ai/), Amsterdam (NL)
+- 2027-11-02 — [Nevi Procurement Day 2027](https://nevi.nl/evenementen/npd), Arnhem (NL)
+- TBA — [Nevi CPO Summit 2027 (invitation only)](https://nevi.nl/en/events/cpo-summit), Netherlands
+- TBA — [Nordic Procurement Summit 2027](https://nordicprocurementsummit.com/), Nordics
