@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Netherlands &amp; Nordics Procurement Hub</title>
+  <link href="https://northsea-s2p.github.io/feed.xml" rel="self"/>
+  <link href="https://northsea-s2p.github.io/"/>
+  <updated>2026-12-30T13:30:00Z</updated>
+  <id>https://northsea-s2p.github.io/</id>
+  <author><name>Niels Hoogkamer</name></author>
+  <entry>
+    <title>Homepage reconciled, JSON-LD parity completed and local-language pages polished</title>
+    <link href="https://northsea-s2p.github.io/changelog/"/>
+    <id>https://northsea-s2p.github.io/changelog/#2026-12-30</id>
+    <updated>2026-12-30T13:30:00Z</updated>
+    <summary>Updated root index.html to link to all 26 new subpages and match 30 December 2026 counts (30 regional 2027 events + Paris outside the region, 28 voices, 34 organisations). Added inline JSON-LD and social meta tags across all 27 pages, localised glossary notes, descriptive anchor text, and restored Women in Procurement and CPO Roundtables links in llms.txt.</summary>
+  </entry>
+</feed>

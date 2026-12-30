@@ -1,7 +1,153 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://northsea-s2p.github.io/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/events/netherlands/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://northsea-s2p.github.io/nl/events/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/netherlands/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/events/sweden/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/sweden/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://northsea-s2p.github.io/sv/events/sweden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/sweden/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/events/norway/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/norway/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://northsea-s2p.github.io/no/events/norway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/norway/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/events/denmark/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/denmark/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://northsea-s2p.github.io/da/events/denmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/denmark/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/events/finland/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/finland/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://northsea-s2p.github.io/fi/events/finland/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/finland/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/organisations/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/training/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/portals/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/podcasts/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/reports/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/voices/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/questions/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/glossary/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://northsea-s2p.github.io/nl/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://northsea-s2p.github.io/no/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/glossary/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/changelog/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/nl/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/nl/events/netherlands/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://northsea-s2p.github.io/nl/events/netherlands/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/netherlands/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/nl/glossary/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://northsea-s2p.github.io/nl/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://northsea-s2p.github.io/no/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/glossary/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/sv/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/sv/events/sweden/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/sweden/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://northsea-s2p.github.io/sv/events/sweden/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/sweden/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/no/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/no/events/norway/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/norway/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://northsea-s2p.github.io/no/events/norway/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/norway/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/no/glossary/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://northsea-s2p.github.io/nl/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://northsea-s2p.github.io/no/glossary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/glossary/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/da/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/da/events/denmark/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/denmark/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://northsea-s2p.github.io/da/events/denmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/denmark/"/>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/fi/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://northsea-s2p.github.io/fi/events/finland/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://northsea-s2p.github.io/events/finland/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://northsea-s2p.github.io/fi/events/finland/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://northsea-s2p.github.io/events/finland/"/>
   </url>
 </urlset>
